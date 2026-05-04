@@ -1,5 +1,3 @@
-# c:\Users\tarek\Desktop\Docker_ComposeProject\deploy.ps1
-
 Write-Host "--- Début du déploiement ordonné Kubernetes ---" -ForegroundColor Cyan
 $ns = "taskapp"
 
