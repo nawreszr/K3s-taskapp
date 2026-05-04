@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: taskapp
+data:
+  DB_NAME: "taskuser"
+  DB_USER: "taskuser"
+  DB_PORT: "5432"
+  DB_HOST: "database-service"
+  BACKEND_PORT: "50"
+  REACT_APP_API_URL: "http://backend-service:50"
